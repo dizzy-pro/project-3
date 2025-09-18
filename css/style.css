@@ -1,0 +1,282 @@
+body {
+    height: 500rem;
+}
+
+.hover-color:hover span {
+    color: #c73850;
+    font-weight: bold;
+}
+
+.dropdown-item:hover {
+    background-color: #3889c7;
+    color: white;
+}
+
+.carousel-item {
+    height: 98vh;
+}
+
+.carousel-color {
+    background-color: rgba(28, 110, 164, 0.7);
+}
+
+.text-blue {
+    color: #3889c7;
+}
+
+.text-white {
+    color: white !important;
+}
+
+.blue-liner {
+    background: linear-gradient(90deg, rgba(3, 37, 79, 1) 0%, rgba(11, 80, 133, 1) 30%, rgba(66, 118, 177, 1) 100%);
+}
+
+.text-dark-light {
+    color: #464d50;
+}
+
+.btn-copy {
+    position: relative;
+}
+
+.bg-linear {
+    background: linear-gradient(180deg, rgba(74, 194, 224, 1) 0%, rgba(40, 152, 222, 1) 60%);
+}
+
+.gradient-text {
+    background: linear-gradient(180deg, #00cfff 10%, #005f99 90%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn-copy::after {
+    content: "Copy to Clipboard";
+    position: absolute;
+    bottom: -2.5rem;
+    right: 0;
+    background: #bde3f1;
+    color: #000;
+    padding: .375rem .625rem;
+    border-radius: .375rem;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(100%, -0.5625rem);
+    transition: 0.2s ease;
+}
+
+.btn-copy:hover::after {
+    opacity: 1;
+}
+
+.bg-img {
+    background-image: url(../image/img1.jpg);
+    height: 25rem;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.w-90 {
+    width: 90%;
+}
+
+.card-img-height {
+    height: 31.25rem;
+    object-fit: cover;
+    width: 100%;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 87.4375rem) {
+    .card-img-height {
+        height: 18.75rem;
+    }
+}
+
+.my-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.my-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background: rgba(113, 228, 251, 0.3);
+    transition: all 0.7s;
+}
+
+.my-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    background: rgba(113, 228, 251, 0.3);
+    transition: all 0.7s;
+}
+
+.my-card:hover::after,
+.my-card:hover::before {
+    width: 100%;
+    height: 100%;
+}
+
+.bg-img1 {
+    background-image: url(../image/img11.jpg);
+    height: 25rem;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.thx-card1,
+.thx-card2,
+.thx-card3 {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: .75rem;
+    overflow: hidden;
+    height: 31.25rem;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.thx-card1::before,
+.thx-card2::before,
+.thx-card3::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: .75rem;
+    z-index: 1;
+    box-shadow: inset 1.25rem 0rem 31.25rem 6.25rem rgba(81, 96, 109, 0.9);
+    transition: 0.5s;
+}
+
+.hero-img {
+    position: relative;
+    z-index: 2;
+    top: auto;
+    width: 100%;
+    padding: 1.25rem;
+}
+
+.thx-card1 {
+    background-image: url(../image/p1.jpg);
+}
+
+.thx-card2 {
+    background-image: url(../image/p2.jpg);
+}
+
+.thx-card3 {
+    background-image: url(../image/p3.jpg);
+}
+
+.thx-card1:hover::before,
+.thx-card2:hover::before,
+.thx-card3:hover::before {
+
+    background: rgba(0, 0, 0, 0.4);
+    box-shadow: inset 1.25rem 0rem 31.25rem 6.25rem rgba(25, 87, 142, 0.9);
+}
+
+.thx-card1:hover,
+.thx-card2:hover,
+.thx-card3:hover {
+    transform: scale(0.95);
+}
+
+.top-content {
+    transition: 0.5s;
+}
+
+.thx-card1:hover .top-content,
+.thx-card2:hover .top-content,
+.thx-card3:hover .top-content {
+    transform: translate(0, 30%);
+}
+
+.podcast-card {
+    box-shadow: 0 0 1.625rem .3125rem #3889c7;
+    min-height: 290px;
+}
+
+.podcast-card-blue {
+    background: linear-gradient(90deg, rgba(191, 202, 219, 1) 5%, rgba(238, 238, 238, 1) 50%);
+}
+
+.podcast-card-green {
+    background: linear-gradient(270deg, rgba(191, 219, 192, 1) 5%, rgba(238, 238, 238, 1) 50%);
+}
+
+@keyframes expandBar {
+    from {
+        width: 1rem;
+    }
+
+    to {
+        width: 9rem;
+    }
+}
+
+.bar {
+    width: 1rem;
+    height: .3125rem;
+    border-radius: .375rem;
+    animation: expandBar 3s forwards;
+}
+
+.blue-bar {
+    background: #3889c7;
+}
+
+.green-bar {
+    background: #4caf50;
+}
+
+
+.card-image {
+    width: 25.75rem;
+}
+
+.trapezoid-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    clip-path: polygon(0 0, 100% 0%, 100% 100%, 15% 100%);
+    transition: 0.5s;
+}
+
+.podcast-card:hover .trapezoid-image {
+    transform: scale(1.2);
+}
+
+.card-image-right,
+.trapezoid-image-right {
+    clip-path: polygon(15% 0, 100% 0%, 100% 100%, 0 100%);
+}
+
+.card-image-left,
+.trapezoid-image-left {
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+}
+
+.list li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.list li:hover {
+    color: #4d1921;
+    font-weight: bold;
+}
